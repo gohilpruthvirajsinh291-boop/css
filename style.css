@@ -1,0 +1,278 @@
+<!-- MENU SECTION -->
+<section class="section">
+  <h2>Menu</h2>
+
+  <!-- HOT COFFEE -->
+  <h3 class="menu-title">☕ Hot Coffee</h3>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0">
+      <div class="card-content">
+        <h3>Caffè Latte</h3>
+        <p>Rich espresso with steamed milk.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+      <div class="card-content">
+        <h3>Caramel Macchiato</h3>
+        <p>Vanilla, milk, espresso & caramel drizzle.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2">
+      <div class="card-content">
+        <h3>Cappuccino</h3>
+        <p>Bold espresso with thick milk foam.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- COLD COFFEE -->
+  <h3 class="menu-title">🧊 Cold Coffee</h3>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+      <div class="card-content">
+        <h3>Cold Brew</h3>
+        <p>Slow-steeped, smooth and refreshing.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86">
+      <div class="card-content">
+        <h3>Iced Americano</h3>
+        <p>Espresso shots over ice.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1598515214211-89d3c73ae83b">
+      <div class="card-content">
+        <h3>Iced Caramel Latte</h3>
+        <p>Cold milk, espresso & caramel.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TEA -->
+  <h3 class="menu-title">🍵 Tea</h3>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62">
+      <div class="card-content">
+        <h3>Matcha Latte</h3>
+        <p>Green tea powder with milk.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574">
+      <div class="card-content">
+        <h3>Chai Tea Latte</h3>
+        <p>Spiced black tea with steamed milk.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9">
+      <div class="card-content">
+        <h3>Iced Peach Tea</h3>
+        <p>Light, fruity and refreshing.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROTEIN SHAKES -->
+  <h3 class="menu-title">🥤 Protein Shakes</h3>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1559847844-5315695dadae">
+      <div class="card-content">
+        <h3>Chocolate Protein Shake</h3>
+        <p>High-protein, creamy chocolate blend.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5">
+      <div class="card-content">
+        <h3>Vanilla Banana Shake</h3>
+        <p>Protein-packed with real banana.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1585238342028-4bbc4a5cc63b">
+      <div class="card-content">
+        <h3>Berry Power Shake</h3>
+        <p>Strawberry, blueberry & whey protein.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- BREAKFAST -->
+  <h3 class="menu-title">🥐 Breakfast</h3>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1550507992-eb63ffee0847">
+      <div class="card-content">
+        <h3>Butter Croissant</h3>
+        <p>Flaky, warm and buttery.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604908554161-1f5c6c7c41c1">
+      <div class="card-content">
+        <h3>Egg & Cheese Sandwich</h3>
+        <p>Perfect morning protein bite.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- LUNCH -->
+  <h3 class="menu-title">🥪 Lunch</h3>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af">
+      <div class="card-content">
+        <h3>Grilled Chicken Sandwich</h3>
+        <p>Juicy chicken with fresh veggies.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+      <div class="card-content">
+        <h3>Veggie Panini</h3>
+        <p>Grilled vegetables & melted cheese.</p>
+      </div>
+    </div>
+  </div>
+</section>
+/* MOBILE RESPONSIVE FIXES */
+@media (max-width: 768px) {
+
+  nav {
+    padding: 15px 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .logo img {
+    width: 38px;
+  }
+
+  /* HERO */
+  .hero {
+    height: auto;
+    padding: 80px 20px;
+    text-align: center;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  /* PROMO */
+  .promo {
+    flex-direction: column;
+    padding: 50px 20px;
+    text-align: center;
+  }
+
+  .promo img {
+    width: 100%;
+  }
+
+  /* SECTIONS */
+  .section {
+    padding: 60px 20px;
+  }
+
+  .section h2 {
+    font-size: 2rem;
+  }
+
+  .menu-title {
+    font-size: 1.5rem;
+    margin: 50px 0 25px;
+  }
+
+  /* CARDS */
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card img {
+    height: 200px;
+  }
+
+  footer {
+    padding: 30px 20px;
+  }
+}
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #1e3932;
+  border-radius: 5px;
+}
+
+/* MOBILE MENU */
+@media (max-width: 768px) {
+
+  nav {
+    flex-direction: row;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  nav ul {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 30px 0;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+    /* HIDDEN BY DEFAULT */
+    display: none;
+  }
+
+  nav ul.show {
+    display: flex;
+  }
+}
